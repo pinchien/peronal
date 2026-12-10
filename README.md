@@ -1,5 +1,29 @@
+# Angel Chien Executive Website V2
+
+20261210
+This is a standalone static HTML/CSS/JavaScript site. No npm installation or build step is needed.
+
+## Publish to existing GitHub Pages repository (`personal`)
+1. Download and extract this ZIP.
+2. In the `personal` repository, replace the old `index.html` and `.github/workflows/deploy.yml` with the versions in this package. Add the `assets/architecture.png` image.
+3. IMPORTANT: Remove the old Vite workflow if it is stored under a different filename. Keep only one GitHub Pages deployment workflow to avoid conflicting deployments.
+4. Commit to `main`. In Settings > Pages choose GitHub Actions.
+5. Open https://pinchien.github.io/personal/ after the workflow succeeds and refresh.
+
+Do not upload the enclosing folder as a folder; files must be in repository root.
+
+## Before public promotion
+- Replace the AC portrait placeholder with an approved real portrait.
+- The contact form opens a mail client without a prefilled recipient. Configure a verified public email or secure form service.
+- Case-study details are placeholders pending approval; do not disclose confidential client or employer information.
+- Articles are labeled planned, not published.
+- This site is one HTML application with seven navigable views, bilingual text, interactive timeline, project filters and case-study dialogs.
+- The included architectural illustration is AI-generated.
+
+
 # Angel Chien | Executive Personal Brand Website
 
+20261209
 Responsive bilingual (English / Traditional Chinese) executive personal branding website built with React, TypeScript, Tailwind CSS, and Vite.
 
 ## Local development
